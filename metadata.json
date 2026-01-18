@@ -1,0 +1,5 @@
+{
+  "name": "Voxel Survivor 3D",
+  "description": "A Brotato-inspired roguelike survivor game. Fight waves of voxel monsters, collect materials, level up stats, and buy weapons in the shop.",
+  "requestFramePermissions": []
+}
